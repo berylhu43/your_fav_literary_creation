@@ -207,6 +207,8 @@ CORS_ALLOWED_ORIGINS = [
     "http://127.0.0.1:5173",
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "tauri://localhost",  # Tauri desktop app (macOS/Linux)
+    "http://tauri.localhost",  # Tauri desktop app (Windows)
 ]
 _extra_origins = os.environ.get("CORS_ALLOWED_ORIGINS", "")
 CORS_ALLOWED_ORIGINS += [o.strip() for o in _extra_origins.split(",") if o.strip()]
